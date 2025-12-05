@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+examples-out/
+
+# VS/IDE
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# macOS
+.DS_Store
+
+# specific
+/examples/
