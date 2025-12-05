@@ -34,7 +34,8 @@ static int Run(string[] arguments)
     }
     catch (Exception ex)
     {
-        Console.Error.WriteLine($"Extraction failed: {ex.Message}");
+        Console.Error.WriteLine("Extraction failed:");
+        Console.Error.WriteLine(ex);
         return 1;
     }
 }

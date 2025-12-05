@@ -23,7 +23,7 @@ public static class Extractor
         SaveBody(message, outputDirectory);
 
         var index = 1;
-        foreach (var attachment in message.Attachments)
+        foreach (var attachment in message.Attachments ?? new List<object>())
         {
             switch (attachment)
             {
@@ -53,7 +53,14 @@ public static class Extractor
                     nestedFileName = SanitizeFileName(nestedFileName);
 
                     var nestedFilePath = Path.Combine(outputDirectory, nestedFileName);
-                    embeddedMessage.Save(nestedFilePath);
+                    try
+                    {
+                        embeddedMessage.Save(nestedFilePath);
+                    }
+                    catch (Exception saveEx)
+                    {
+                        Console.Error.WriteLine($"Warning: failed to save embedded message to {nestedFilePath}: {saveEx.Message}");
+                    }
 
                     var nestedFolderName = Path.GetFileNameWithoutExtension(nestedFileName) ?? $"message-{index}";
                     var nestedFolder = Path.Combine(outputDirectory, nestedFolderName);

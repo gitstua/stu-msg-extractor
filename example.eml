@@ -1,0 +1,107 @@
+From: "Jane Citizen" <jane.citizen@example.com>
+To: "Stu Tester" <stu.tester@example.net>
+Cc: "Rewards Team" <rewards@example.org>
+Subject: Our token of appreciation for the 11th anniversary
+Date: Fri, 05 Dec 2025 09:15:00 +1100
+Message-ID: <20251205091500.12345@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mixed_4c39fabc27"
+
+--mixed_4c39fabc27
+Content-Type: multipart/alternative; boundary="alt_7b1fe2aa11"
+
+--alt_7b1fe2aa11
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Stu,
+
+Thank you for being with Utopia Financial for 11 years!
+
+As a token of our appreciation, we’ve credited a $50 gift card to your rewards account.
+
+Account holder: Stu Tester
+Client ID: 0012345678
+Email on file: stu.tester@example.net
+Contact number: 0412 345 678
+Mailing address: 123 Example Street, Canberra ACT 2601
+
+You can log in to the secure portal at:
+https://portal.utopiafinancial.example/login
+
+If you did not expect this message, please call us on 1300 555 777
+between 9:00am and 5:00pm AEST, Monday to Friday.
+
+Kind regards,
+Jane Citizen
+Senior Relationship Manager
+Utopia Financial Services
+jane.citizen@example.com
+Phone: (02) 6111 2222
+
+This email may contain confidential information intended only for the named recipient.
+
+--alt_7b1fe2aa11
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html>
+  <body style="font-family: Arial, sans-serif; font-size: 14px;">
+    <p>Hi Stu,</p>
+
+    <p>
+      Thank you for being with <strong>Utopia Financial</strong> for
+      <strong>11 years</strong>!
+    </p>
+
+    <p>
+      As a token of our appreciation, we’ve credited a
+      <strong>$50 gift card</strong> to your rewards account.
+    </p>
+
+    <table cellpadding="4" cellspacing="0" border="0">
+      <tr><td><strong>Account holder:</strong></td><td>Stu Tester</td></tr>
+      <tr><td><strong>Client ID:</strong></td><td>0012345678</td></tr>
+      <tr><td><strong>Email on file:</strong></td><td>stu.tester@example.net</td></tr>
+      <tr><td><strong>Contact number:</strong></td><td>0412 345 678</td></tr>
+      <tr><td><strong>Mailing address:</strong></td><td>123 Example Street, Canberra ACT 2601</td></tr>
+    </table>
+
+    <p>You can log in at:<br />
+      <a href="https://portal.utopiafinancial.example/login">
+        https://portal.utopiafinancial.example/login
+      </a>
+    </p>
+
+    <p>
+      If you did not expect this message, please call us on
+      <strong>1300 555 777</strong>.
+    </p>
+
+    <p>
+      Kind regards,<br />
+      <strong>Jane Citizen</strong><br />
+      Senior Relationship Manager<br />
+      Utopia Financial Services<br />
+      <a href="mailto:jane.citizen@example.com">jane.citizen@example.com</a><br />
+      Phone: (02) 6111 2222
+    </p>
+
+    <hr />
+    <p style="font-size: 11px; color: #666;">
+      This email may contain confidential information intended only for the named recipient.
+    </p>
+  </body>
+</html>
+
+--alt_7b1fe2aa11--
+
+--mixed_4c39fabc27
+Content-Type: text/plain; name="RewardInfo.txt"
+Content-Disposition: attachment; filename="RewardInfo.txt"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBqdXN0IGEgZHVtbXkgYXR0YWNobWVudCB1c2VkIGZvciB0ZXN0aW5nIG1zZy1yZWFkZXIu
+Ck5vdGhpbmcgaGVyZSBoYXMgcGVyc29uYWwgZGF0YS4KCg==
+
+--mixed_4c39fabc27--

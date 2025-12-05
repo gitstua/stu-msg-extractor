@@ -13,6 +13,17 @@ fi
 rm -rf "$OUT_DIR"
 mkdir -p "$OUT_DIR"
 
+
+# extract a single file example.msg which is in the root folder
+echo "Extracting example.msg -> $OUT_DIR"
+(cd "$ROOT" && dotnet run -- "$ROOT/example.msg" "$OUT_DIR")
+echo "Done extracting example.msg"
+
+# extract example2.msg from root
+echo "Extracting example2.msg -> $OUT_DIR"
+(cd "$ROOT" && dotnet run -- "$ROOT/example2.msg" "$OUT_DIR")
+echo "Done extracting example2.msg"
+
 shopt -s nullglob
 msgs=("$EXAMPLES_DIR"/*.msg)
 if [ ${#msgs[@]} -eq 0 ]; then
